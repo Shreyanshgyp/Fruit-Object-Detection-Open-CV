@@ -1,0 +1,13 @@
+# 0 bbox=(182,44,150,151) area=17587 circ=0.88 sol=0.99 aspect=0.99 hue*=14 S=202 V=161 -> ('apple', 'red')
+# 1 bbox=(162,231,157,155) area=17543 circ=0.84 sol=0.98 aspect=1.01 hue*=10 S=205 V=144 -> ('apple', 'red')
+# 2 bbox=(72,136,151,155) area=15574 circ=0.79 sol=0.98 aspect=0.97 hue*=11 S=203 V=167 -> ('apple', 'red')
+# 3 bbox=(5,247,141,150) area=15942 circ=0.86 sol=0.99 aspect=0.94 hue*=12 S=199 V=165 -> ('apple', 'red')
+# 4 bbox=(20,25,147,154) area=15936 circ=0.81 sol=0.98 aspect=0.95 hue*=11 S=206 V=159 -> ('apple', 'red')
+# 5 bbox=(480,238,160,154) area=17368 circ=0.83 sol=0.98 aspect=1.04 hue*=26 S=249 V=235 -> ('orange', '')
+# 6 bbox=(320,233,157,150) area=16475 circ=0.84 sol=0.98 aspect=1.05 hue*=26 S=250 V=238 -> ('orange', '')
+# 7 bbox=(405,137,145,158) area=14340 circ=0.77 sol=0.98 aspect=0.92 hue*=27 S=251 V=240 -> ('orange', '')
+# 8 bbox=(340,42,143,145) area=15238 circ=0.86 sol=0.99 aspect=0.99 hue*=27 S=250 V=236 -> ('orange', '')
+# 9 bbox=(482,39,136,146) area=14305 circ=0.87 sol=0.99 aspect=0.93 hue*=26 S=250 V=236 -> ('orange', '')
+5 apples, 5 oranges  | unmatched blobs: 0  | processing time: 183.9 ms  | saved output/fruits_labeled.jpg
+5 apples, 5 oranges  | unmatched blobs: 0  | processing time: 129.7 ms  | saved output/var_dim_labeled.jpg
+5 apples, 5 oranges  | unmatched blobs: 0  | processing time: 142.3 ms  | saved output/var_darkbg_labeled.jpg
